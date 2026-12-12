@@ -7,7 +7,7 @@
     "mcversion": "1.12.2",
     "authorList": ["HBMZZ"],
     "credits": "Content derived from NTM Cursed Addon by Leafia and movblock, used under the PolyForm Shield License 1.0.0. See NOTICE-hbmzz-addon.md and LICENSE-PolyForm.txt inside this jar.",
-    "logoFile": "",
+    "logoFile": "logo.png",
     "url": "",
     "updateUrl": "",
     "screenshots": [],
